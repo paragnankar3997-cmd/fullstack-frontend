@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
-import { itemsApi, Item } from './api/client';
+import { itemsApi } from './api/client';
+import type { Item } from './api/client';
 import './index.css';
 
 function App() {
